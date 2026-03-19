@@ -1,7 +1,7 @@
 # Stockfish 16 Android Mirror for "Chess 2"
 
 > [!IMPORTANT]
-> This repository is a mirror of the Stockfish 16 source code, provided to comply with the **GNU General Public License v3 (GPLv3)** for the Android application **Chess 2**. No changes have been made to the original engine code.
+> This repository is a mirror of the Stockfish 16 source code, provided to comply with the GNU General Public License v3 (GPLv3) for the Android application Chess 2. The core engine logic remains unchanged; however, build configurations have been updated to support 16kb page sizes for compatibility with Android 15 and newer.
 
 ---
 
